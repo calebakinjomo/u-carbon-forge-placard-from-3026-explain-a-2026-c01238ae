@@ -2,7 +2,7 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 
 const ENTRY =
-  "Lint Roller, 2026: a sticky cylinder rolled across clothing to lift the hair of animals the household insisted it did not own, its used sheets peeling away like pages from a diary no one would admit to keeping.";
+  "Lint Roller, 2026: a sticky cylinder rolled across clothing to lift the hair of pets the household insisted it did not own, its used sheets peeling away like pages from a diary no one would admit to keeping.";
 
 const outDir = "/output";
 const outFile = path.join(outDir, "entry.txt");
